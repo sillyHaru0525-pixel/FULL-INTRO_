@@ -1,4 +1,4 @@
-# FULL-INTRO
+# FULL-INTRO ⋆ ˚｡⋆౨ৎ˚
 <img width="735" height="450" alt="7bbbcecea3dde9758cff52a300ce4d98" src="https://github.com/user-attachments/assets/66e0777f-4dbd-4c18-8832-ea5b9cff4920" />
 OK OK TS IS SERIOUS NOW
 
