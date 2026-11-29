@@ -8,7 +8,7 @@ Age: old enough (hahaha i'm so funny guys)
 Atheist pls do not force ur religion on me
 personality: ambivert, so good at making puns or dad jokes, energetic online, always bored yo life is SHIET
 
-gender: apagender (idc abt my gender)        sexuality: pansexual i love my bf sm people call me "Monika if she was autistic"
+gender: apagender (idc abt my gender)        sexuality: pansexual i love my gf sm people call me "Monika if she was autistic"
 
 my problems: eating problems, sleep deprived 
 
